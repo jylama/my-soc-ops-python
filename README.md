@@ -1,10 +1,41 @@
 🌐 [Português (BR)](README.pt_BR.md) | [Español](README.es.md)
 
-# Soc Ops
+# 🎯 Soc Ops — Social Bingo
 
-Social Bingo game for in-person mixers. Find people who match the questions and get 5 in a row!
+> **Break the ice, make connections, win at networking!**
 
----
+Soc Ops is an interactive social bingo game designed for in-person mixers, team events, and conferences. Find people who match the prompts, mark your card, and race to get 5 in a row.
+
+## ✨ Features
+
+- 🎲 **Randomized boards** — Every player gets a unique arrangement
+- 💾 **Auto-save progress** — Pick up where you left off
+- 🏆 **Bingo detection** — Automatic win detection for rows, columns, and diagonals
+- 🎉 **Celebration modal** — Confetti-worthy victory screen
+- 📱 **Mobile-first** — Works great on phones at events
+
+## 🚀 Quick Start
+
+### Prerequisites
+- [Python 3.13+](https://www.python.org/downloads/)
+- [uv](https://docs.astral.sh/uv/) (Python package manager)
+
+### Run Locally
+```bash
+uv sync
+uv run uvicorn app.main:app --reload --port 8000
+# Open http://localhost:8000
+```
+
+### Test
+```bash
+uv run pytest
+```
+
+### Lint
+```bash
+uv run ruff check .
+```
 
 ## 📚 Lab Guide
 
@@ -17,9 +48,3 @@ Social Bingo game for in-person mixers. Find people who match the questions and 
 | [**04**](https://copilot-dev-days.github.io/agent-lab-python/docs/step.html?step=04-multi-agent) | Multi-Agent Development |
 
 > 📝 Lab guides are also available in the [`workshop/`](workshop/) folder for offline reading.
-
----
-
-## 🚀 Getting Started
-
-Head to **[Part 00: Overview](https://copilot-dev-days.github.io/agent-lab-python/step.html?step=00-overview)** for prerequisites and setup instructions.
